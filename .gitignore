@@ -1,0 +1,21 @@
+# Entorno virtual
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE
+.vscode/
+.idea/
+
+# Env
+.env
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# NO ignoramos db.sqlite3 ni media/ para que el docente pueda clonar y ver los datos
